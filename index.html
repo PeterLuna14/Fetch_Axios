@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Library: Fetch vs Axios | Pedro Luna</title>
+    <style>
+        :root { --primary: #97ce4c; --secondary: #007bff; --bg: #15171e; --card-bg: #202329; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg); color: white; margin: 0; padding: 20px; text-align: center; }
+        h1 { color: var(--primary); font-size: 2.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        .controls { margin: 30px 0; }
+        button { padding: 12px 30px; font-size: 1rem; cursor: pointer; margin: 10px; border-radius: 50px; border: none; font-weight: bold; transition: all 0.3s ease; text-transform: uppercase; }
+        #fetch-btn { background: #f39c12; color: white; box-shadow: 0 4px 15px rgba(243, 156, 18, 0.3); }
+        #axios-btn { background: var(--secondary); color: white; box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3); }
+        button:hover { transform: translateY(-3px); filter: brightness(1.2); }
+        #data-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; max-width: 1300px; margin: 0 auto; padding: 20px; }
+        .game-card { background: var(--card-bg); border-radius: 15px; overflow: hidden; border: 1px solid #333; transition: 0.3s; position: relative; }
+        .game-card:hover { border-color: var(--primary); transform: scale(1.03); }
+        .game-card img { width: 100%; height: 200px; object-fit: cover; }
+        .info { padding: 15px; text-align: left; }
+        .info h3 { margin: 0 0 10px 0; font-size: 1.2rem; color: #fff; }
+        .rating { background: #444; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; color: var(--primary); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>🎮 Game Library Explorer</h1>
+    <p>Comparativa de peticiones asíncronas para el catálogo de RAWG</p>
+    
+    <div class="controls">
+        <button id="fetch-btn">🎮 Cargar con Fetch</button>
+        <button id="axios-btn">⚡ Cargar con Axios</button>
+    </div>
+
+    <div id="data-container">
+        </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
